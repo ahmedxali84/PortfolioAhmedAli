@@ -1,0 +1,9 @@
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Divider between sections */
+section + section {
+  position: relative;
+}
